@@ -1,4 +1,6 @@
-﻿namespace G_NET_67_OOP3
+﻿using MovieTicketSystem;
+
+namespace G_NET_67_OOP3
 {
     internal class Program
     {
@@ -43,6 +45,32 @@
              Yes, you can create an object using new. The sealed keyword only stops inheritance, not instantiation
              
              */
+            #endregion
+            #region PROJECT
+
+            //  Create a Cinema and open it
+            Cinema cinema = new Cinema("Galaxy Cinema");
+            cinema.OpenCinema();
+
+            //  Create one of each ticket type and add them to the Cinema
+            StandardTicket t1 = new StandardTicket("Inception", 120m, "A-5");
+            VIPTicket t2 = new VIPTicket("Avengers", 200m, true);
+            IMAXTicket t3 = new IMAXTicket("Dune", 150m, false); // Base: 150, If 3D was true it adds 30
+
+            cinema.AddTicket(t1);
+            cinema.AddTicket(t2);
+            cinema.AddTicket(t3);
+
+            //  Print all tickets
+            cinema.PrintAllTickets();
+
+            // Additional Output Details Matching Example
+            Console.WriteLine("\n========== Statistics ==========");
+            Console.WriteLine($"Total Tickets Created: {Ticket.GetTotalTickets()}");
+
+            //  Close the Cinema
+            cinema.CloseCinema();
+
             #endregion
         }
     }
