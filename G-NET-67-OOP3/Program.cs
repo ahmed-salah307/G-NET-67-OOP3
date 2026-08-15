@@ -18,6 +18,32 @@
              
              */
             #endregion
+            #region Q2
+            /*
+             a)
+
+               Yes, a child class in a different assembly can access a protected field through inheritance 
+
+               No, it cannot be accessed through an object instance from outside the class hierarchy
+
+            b)
+
+             protected internal: Accessible anywhere within the same assembly OR in derived classes in other assemblies (OR relationship)
+
+           private protected: Accessible ONLY within the containing class OR derived classes that are in the same assembly (AND relationship)
+
+              c)
+
+              When applied to a class: Prevents other classes from inheriting from it
+
+               When applied to a method: Prevents derived classes from overriding that specific method (must be used with override)
+
+             d)
+
+             Yes, you can create an object using new. The sealed keyword only stops inheritance, not instantiation
+             
+             */
+            #endregion
         }
     }
 }
